@@ -1,11 +1,11 @@
 # Current Research
 
-## Explainable AI for MRI based MGMT prediction
+## Interpretable deep learning for brain MRI
 
-My doctoral research investigates **predictive performance and interpretability** in deep learning for glioblastoma MRI analysis.
+My doctoral research focuses on understanding and evaluating model decisions in MRI-based MGMT prediction. Interpretability is the primary objective, with predictive performance as a complementary objective.
 
-The central application is MGMT promoter methylation prediction from brain MRI. The work explores knowledge-based image processing and explainable artificial intelligence to better understand the information used by predictive models.
+A journal manuscript has been submitted to the **International Journal of Biomedical Engineering and Technology (IJBET)**, Inderscience.
 
-Detailed methods, experimental results and supporting implementation will be shared **after publication**.
+The manuscript, detailed methods, experimental results and supporting implementation are not publicly available at this stage.
 
-[Project theme](./DSEG_LIME_KBF/) · [Research profile and publication](../README.md) · [CV and academic documents](../My%20Documents/)
+[Project overview](./Interpretable_MRI/) · [Research profile and publication](../README.md) · [CV and academic documents](../My%20Documents/)

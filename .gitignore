@@ -25,7 +25,11 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Unpublished contribution retained locally until publication
-/Current_Research/DSEG_LIME_KBF/code/
-/Current_Research/DSEG_LIME_KBF/results/
-/Current_Research/DSEG_LIME_KBF/figures/
+# Keep unpublished research assets local; only overview pages are public.
+/Current_Research/**
+!/Current_Research/**/
+!/Current_Research/Readme.md
+!/Current_Research/Interpretable_MRI/README.md
+/contribution/
+/manuscripts/
+/drafts/
